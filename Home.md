@@ -1,4 +1,4 @@
 # jekyll-toc Wiki
 
 - Upgrade Guide
-  - [[3.0 Upgrade Guide]]
+  - [[0.3 Upgrade Guide]]
